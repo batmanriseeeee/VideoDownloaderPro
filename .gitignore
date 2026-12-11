@@ -1,0 +1,9 @@
+﻿.venv/
+build/
+dist/
+downloads/
+history.json
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
